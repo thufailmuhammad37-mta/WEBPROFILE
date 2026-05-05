@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block content %}
+ <div class="container">
+      <div class="card">
+        <h3>Jadwal Kegiatan Belajar</h3>
+        <div style="overflow-x: auto">
+          <table class="table">
+            <tr>
+              <th>Mulai</th>
+              <th>Selesai</th>
+              <th>Hari</th>
+              <th>Kegiatan</th>
+            </tr>
+            <tr>
+              <td>08:00</td>
+              <td>10:15</td>
+              <td>Senin</td>
+              <td>Pelajaran B.Arab (ABY)</td>
+            </tr>
+            <tr>
+              <td>10:15</td>
+              <td>13:00</td>
+              <td>Senin</td>
+              <td>ISTIRAHAT</td>
+            </tr>
+            <tr>
+              <td>13:00</td>
+              <td>14:45</td>
+              <td>Senin</td>
+              <td>Pelajaran B.Arab (ABY)</td>
+            </tr>
+            <tr>
+              <td>06:30</td>
+              <td>11:00</td>
+              <td>Ahad</td>
+              <td>LIBUR (Pagi-Siang)</td>
+            </tr>
+            <tr>
+              <td>19:30</td>
+              <td>21:00</td>
+              <td>Ahad</td>
+              <td>Penelponan</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+{% endblock %}

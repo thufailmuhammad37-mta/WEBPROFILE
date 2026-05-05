@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Website Profil{% endblock %}
+{% block page_title %}HSI Boarding School Purworejo{% endblock %}
+{% block subtitle %}Website Profil Sederhana — Kelas X{% endblock %}
+
+{% block content %}
+{% load static %}
+
+<div class="header">
+       <nav class="nav" id="nav">
+      
+    
+    <a
+    href="{% url 'index' %}"
+    class="{% if request.resolver_match.url_name == 'index' %}active{% endif %}"
+  >Beranda</a>
+    <a
+    href="{% url 'biodata' %}"
+    class="{% if request.resolver_match.url_name == 'biodata' %}active{% endif %}"
+  >Biodata</a>
+  
+      <a
+    href="{% url 'jadwal' %}"
+    class="{% if request.resolver_match.url_name == 'jadwal' %}active{% endif %}"
+  >Jadwal</a>
+      <a
+    href="{% url 'galeri' %}"
+    class="{% if request.resolver_match.url_name == 'galeri' %}active{% endif %}"
+  >Galeri</a>
+      <a
+    href="{% url 'feedback' %}"
+    class="{% if request.resolver_match.url_name == 'feedback' %}active{% endif %}"
+  >Feedback</a>
+    </nav>
+         <br>
+     
+</div>

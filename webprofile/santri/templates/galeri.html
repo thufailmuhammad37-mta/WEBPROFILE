@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Website Profil{% endblock %}
+{% block page_title %}HSI Boarding School Purworejo{% endblock %}
+{% block subtitle %}Website Profil Sederhana — Kelas X{% endblock %}
+
+{% block content %}
+<section class="section">
+      <h2 class="section-title">Karya Saya</h2>
+      <div class="gallery">
+        <figure class="card">
+          <img src="{% static 'images/orang sakit.jpg' %}" alt="Diri Saya" />
+          <figcaption>
+            <B>Foto Saya saat berada di depan asrama ibnu qoyyim.</B>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <img src="{% static 'images/proyek.saya.png' %}" alt="Hasil Cooding" />
+          <figcaption><b>Hasil cooding awal bikin wabsite profil saya.</b></figcaption>
+        </figure>
+        <figure class="card">
+          <img src="{% static 'images/foto.diri.saya.jpg' %}" alt="Hobi Saya" />
+          <figcaption><b>Hobi saya nongkrong bersama kawan-kawan.</b></figcaption>
+        </figure>
+        <figure class="card">
+          <img src="{% static 'images/proyek.saya.png' %}" alt="Coodingan Saya" />
+          <figcaption><b>Hasil coodingan saya saat belajar html.</b></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Karya Video</h2>
+      <div class="video-container">
+        <iframe
+          src="{% static 'images/stracing.mp4' %}"
+          title="Video Santri Stracing"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+{% endblock %}
+

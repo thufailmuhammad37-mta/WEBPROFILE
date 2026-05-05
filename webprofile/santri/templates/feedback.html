@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Website Profil{% endblock %}
+{% block page_title %}HSI Boarding School Purworejo{% endblock %}
+{% block subtitle %}Website Profil Sederhana — Kelas X{% endblock %}
+
+{% block content %}
+  <div class="container">
+      <div class="card">
+        <h3>Formulir Kontak & Saran</h3>
+        <form>
+          <label>Nama Lengkap Anda (Opsional):</label>
+          <input type="text" placeholder="Tulis nama Anda" />
+
+          <label>Email Anda:</label>
+          <input type="email" placeholder="nama@email.com" required />
+
+          <label>Rating Kepuasan Website !! (1-10):</label>
+          <input type="number" min="1" max="10" required />
+
+          <label>Rekomendasi Website Ini?</label>
+          <input type="radio" name="rekom" value="ya" /> Ya, Sangat
+          <input type="radio" name="rekom" value="mungkin" /> Biasa Saja
+          <input type="radio" name="rekom" value="tidak" /> Tidak
+
+          <label>Topik yang paling menarik ?:</label>
+          <input type="checkbox" /> Beranda <input type="checkbox" /> Biodata
+          <input type="checkbox" /> Jadwal <input type="checkbox" /> Galeri
+
+          <label>Saran Pengembangan:</label>
+          <select>
+            <option>-- Pilih Bidang --</option>
+            <option>Desain</option>
+            <option>Konten</option>
+            <option>Programmer</option>
+          </select>
+
+          <label>Pesan/Saran Lengkap:</label>
+          <textarea
+            rows="4"
+            placeholder="Tulis pesan dan saran Anda di sini..."
+          ></textarea>
+
+          <div class="form-actions">
+            <button type="reset" class="btn btn-secondary">Atur Ulang</button>
+            <button type="submit" class="btn btn-primary">
+              Kirim Feedback
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    {% endblock %}

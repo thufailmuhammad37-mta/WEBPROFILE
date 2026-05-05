@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Website Profil{% endblock %}
+{% block page_title %}HSI Boarding School Purworejo{% endblock %}
+{% block subtitle %}Website Profil Sederhana — Kelas X{% endblock %}
+
+{% block content %}
+  <div class="container">
+    <div class="box">
+      <h1 class="center">Biodata Saya</h1>
+      <hr />
+      <p>
+        <b>Nama Lengkap:</b> Muhammad Thufail Al-ghifari
+        <br />
+        <b>Kelas:</b> 10.A
+        <br />
+        <b>Asal:</b> Jakarta Timur
+        <br />
+        <b>Sekolah:</b> SMA IT HSI Purworejo Boording School
+      </p>
+    </div>
+
+    <div class="box">
+      <h3 class="section-title">Tentang Diri Saya</h3>
+      <img
+        class="photo"
+        src="{% static 'images/Orang sakit.jpg' %}"
+        alt="Foto Diri"
+        title="Foto Diri Saya"
+      />
+      <p>
+        Saya adalah seorang santri yang saat ini sedang memperbaiki diri atau
+        menimba ilmu di HSI Boarding School Purworejo. Saya sangat bersemangat
+        dalam belajar agama dan ilmu dunia. Selain itu, saya juga memiliki
+        beberapa hobi yang saya jalani untuk mengisi waktu luang.
+      </p>
+    </div>
+
+    <div class="box">
+      <h3 class="section-title">Hobi</h3>
+      <p>Berikut adalah beberapa hobi yang saya sukai:</p>
+      <ul>
+        <li>Bersepeda</li>
+        <li><s>Memelihara hewan</s> (Lagi tidak)</li>
+        <li>Ngoding</li>
+        <li>Nongkrong</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h3 class="section-title">Cita-cita</h3>
+      <p>
+        Saya bercita-cita menjadi
+        <u>seorang pengusaha yang juga profesional di bidang teknologi</u>,
+        agar bisa bermanfaat bagi orang lain yang membutuhkan.
+      </p>
+    </div>
+  </div>
+{% endblock %}
+   
